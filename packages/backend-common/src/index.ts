@@ -1,0 +1,1 @@
+export const JWT_PASS=process.env.JWT_PASS||"123123"  //we need to install @types/node in here to use process
